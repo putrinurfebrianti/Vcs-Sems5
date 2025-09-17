@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #ffffff; 
+    color: rgb(185, 178, 178);
+}
+
+.container {
+    max-width: 800px;
+    margin: 30px auto;
+    background-color: #152445; 
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 50px;
+    margin-top: 30px;
+
+}
+
+.header img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid rgb(147, 180, 242);
+    
+}
+
+h1 {
+    margin: 0;
+    font-size: 2em;
+}
+
+h2 {
+    margin: 10px 0 5px 0;
+    font-size: 1.2em;
+    border-bottom: 1px solid white;
+    padding-bottom: 5px;
+}
+
+p {
+    margin: 5px 0;
+}
+
+.section {
+    margin-bottom: 20px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+.profile-pic {
+   
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+
+}
